@@ -1,8 +1,11 @@
-**As a** [role]
-**I need** [function/feature]
-**So that** [benefit/value]
+**As a** catalog manager
+**I need** the ability to create a product in the catalog
+**So that** new products can be added for customers
 
-**Acceptance Criteria:**
-**Given** [context]
-**When** [action]
-**Then** [outcome]
+### Acceptance Criteria
+
+```gherkin
+Given a valid product does not exist
+When I submit product details
+Then the product should be created in the catalog
+```
